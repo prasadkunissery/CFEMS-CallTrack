@@ -1,0 +1,893 @@
+date_identified,description,priority,status,issue_category,reported_by,assigned_to,close_date,impact,user_affected,remarks
+2026-02-07,"""There has been feedback from several contractors and ITSC users that it is not a good idea to prompt the message below.
+CFEMS is a monitoring system, and both the call center and ITSC rely on the beep sound. They often miss clicking this option.
+
+LTA ITSC has already provided feedback to the main LTA office, requesting the removal of this option. 
+Please let me know if there would be any impact in removing this option.  ""
+",High,Closed,,Kone,Saiful,2026-02-27,,,Fixed and deployed
+2025-02-14,"""Mobile App - CFEMS V2 - Two issues.
+1, PUMP Running - not correct ---> FIXED. 
+2. PUMP / LIFT & ESCALATOR Maintenance Count are not correct""
+",Medium,Closed,Application Bugs (L2),Bernard,Nagib,2025-02-17,Mobile App,All Users,Unable to replicate the problem
+2025-02-14,"The mentioned sites for monthly servicing on 12th Feb 25 are changed to 
+
+1)	S088 Boon Lay Way near Lakeside MRT – PL1 – 25/02/25
+2)	S088 Boon Lay Way near Lakeside MRT – PL2 – 25/02/25
+3)	S095 Eu Tong Seng Street PL1 – 14/02/25
+4)	S095 Eu Tong Seng Street PL2 – 14/02/25
+5)	S088 Boon Lay Way near Lakeside MRT – PL1 19/02/25
+6)	S088 Boon Lay Way near Lakeside MRT – PL2 19/02/25 
+
+All the above sites new servicing dates have been updated by our callcentre.",Medium,Closed,Application Bugs (L2),Chevaliar,Prasad,,,,"Maintenace schedule date adjustments in CFEMS V2,  all scheduled data has been migrated from V1."
+2025-02-14,Why this SmS message like this: A250431910-020469 @ . Please acknowledge.,High,Closed,Application Bugs (L2),Bernard,Saiful,2025-02-13,SMS,All,"When LTA id column is blank in the site building setup,the sms message not properly checking the NULL column,  Bug has been fixed"
+2025-02-14,"Alert sound not hearing - Kone callcentre
+Kone callcentre using FirFox.  Informed them to try with Google Chrome",High,Closed,Others (L1),Kone,Saiful,,,,Kone Desktop issue
+2025-02-14,"please provide our SJ Site Engineers with access to view all sites for testing purposes.
+Every site is required to complete T&C before commissioning.
+
+Currently – View Device Alarms/ Status – page cannot view Sites that are not activated.",Medium,Closed,Access Issue (L1),Lye bee,Prasad,2025-02-18,,SJ technician,
+2025-02-14,Duplicate alarm cases on Contractors new cases menu page,High,Closed,Others (L1),Chevaliar,Saiful,,,,
+2025-02-14,"1. ESCALATOR HOTSPOT cases are wrong.  -escalator safety circuit open alarm - shows 83 cases for the last 30 days??
+Escalator Hotspots - Repeated Occurrence for specific equipment:-
+Lift & Escalator-
+3 or more occurrence based on 30 days period -> Red Color
+2 or more occurrence based on 30 days periso -> Amber color
+
+2. LIFT Expiring PTO - NO Data",High,Closed,Enhancement (L2),Bernard,Nagib,,,LTA,"LTA want to modify with site counts
+Last 7 days cases."
+2025-02-14,"LTA is unable to edit or remove the contents for Contract No: TR329. Contract TR329 will be removed soon, and all the associated escalators will be moved to another contract number (TR390).
+Please advise on how to remove the contents or delete the data from the table tbl_inventory.",High,Closed,Request (L1),Bernard,Prasad,,,LTA,
+2025-02-14,"Search alarm history page - Site number is mandantory,  
+Remove site number selection as mandatory",High,Closed,Request (L1),OTIS,Prasad,2025-02-19,,ALL,
+2025-02-14,"There has been feedback from several contractors and ITSC users that it is not a good idea to prompt the message below.
+CFEMS is a monitoring system, and both the call center and ITSC rely on the beep sound. They often miss clicking this option.
+
+LTA ITSC has already provided feedback to the main LTA office, requesting the removal of this option. 
+Please let me know if there would be any impact in removing this option.  ",High,Closed,Request (L1),Kone,Prasad,,,,Unable to simulate the problem
+2025-02-14,"Mobile App - CFEMS V2 - Two issues.
+1, PUMP Running - not correct ---> FIXED. 
+2. PUMP / LIFT & ESCALATOR Maintenance Count are not correct",High,Closed,Application Bugs (L2),Prasad,Nagib,,,,
+2025-02-19,Setup - Building table - Export to Excel shows -Activated Sites columns shows as -> Activated = NO,Low,Closed,Others (L1),Prasad,Nagib,,,,
+2025-02-19,"S011 Upper Paya Lebar Road Mixer Monitoring Points
+
+Hi Prasad
+
+Please help to configure additional points (Points List attached), thanks.
+",Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-02-19,Is the sound of the notification resolved for KONE?,High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-24,"Site S521 - RTU KEY SWITH inserted, but newly triggered alarms not masked",High,Closed,Access Issue (L1),Prasad,Nagib,,,,
+2025-02-24,Please assist to omit yellow highlighted cases and appreciate you can regenerate the omitted late response to me.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-02-24,"Please see the comments below on the dashboard for your follow up:
+
+1.	Old Title: Active Alarms (Contract Wise)
+New Title: Active Alarms
+
+2.	Old Title: Escalator Hotspot
+To reflect only alarm occurrences of three or more times per week for specific equipment
+For e.g., when mouse over, it should show “(Esc 1) ESC RS485 I/O Comm Failure @ S015, Scotts Road / C.K Tang. Total: 5”
+New Title: Escalator Alarm Hotspot Occurrences ? 3
+
+3.	Old Title: Lift Hotspot
+To reflect only alarm occurrences of three or more times per week for specific equipment
+For e.g., when mouse over, it should show “(Lift 1) Door Lock Shorted @ S506, Tanjong Katong Road near Paya Lebar Quarter 3. Total: 5”
+New Title: Lift Alarm Hotspot Occurrences ? 3
+
+4.	Title: Expiring Escalator PTO & Title: Expiring Lift PTO
+It should reflect two charts for each individual contract, showing quantity expiring in 1 month and 3 months. Currently, it is displaying only the expired ones.
+
+5.	Title: High Water Level Alarm Occurrences for past 6 months
+Is the data accurate? Dec 2024 there are 299 occurrences for TR302C      
+
+6.	Can we have a timeline for the completion of subsequent dashboard development?
+For Aircon, Mech Vent, Fire System and CFEMS",Medium,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-02-25,"View BitMap Table, sort lta_bitmap_bitstart no - useful to technicians during the site test.",Low,Closed,Request (L1),Prasad,Prasad,,,,
+2025-02-27,"Inventory Data -LIFT invenotry data has been re-loaded, due to missing data",High,Closed,Request (L1),Prasad,Prasad,2025-02-27,,,
+2025-02-27,Form 2 - remove Seconds from  Arrival Date & Completion Time column,High,Closed,Enhancement (L2),Prasad,Nagib,2025-02-27,,,
+2025-02-27,"Mobile App - Case detail page - Contract Number not showing.
+In V1. Contractor company (Contract nbr) shows below the case id.  Chevalier (ER439) (see below)
+But V2 it shows as Company Code (Site no) .   CHE(S102)",High,Closed,Enhancement (L2),Prasad,Nagib,2025-02-28,,,
+2025-02-27,"The SMS messages contain blank spaces between ""(Alarm Description"" and ""@block-ltaid).""
+This may be occurred due to my data migration. ",High,Closed,Others (L1),Prasad,Nagib,2025-03-03,,,Fault Descriptions load with blank spaces
+2025-02-27,S183 -  Device tables shows with duplicates for some devices,High,Closed,Others (L1),Prasad,Nagib,,,,
+2025-02-27,Please assist to remove the highlighted case.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-02-27,Form2 - Failed to retrieve Escalator cases of TR390.,High,Closed,Access Issue (L1),Prasad,Nagib,,,,Contractor mapping
+2025-02-28,"Form 1 – Shows negative values in the Non-Urgent and Urgent columns.
+•	The Non-Urgent column should be blank instead of showing negative values.
+•	The Urgent column should have its negative values corrected.",High,Closed,Application Bugs (L2),Bernard,Nagib,2025-02-28,,,
+2025-02-28,"ALL Search Windows – Include ""ALL"" in the column list (as shown).
+
+Like in the Alarm or Status column
+ 
+•	Remove the % filter in “Site Nbr” column that was previously modified",High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-28,"Due to multiple faults in the HOTSPOT dashboard, please include Contract Nbr as a filter for LTA only.
+This filter will help analyze faults based on specific contracts, allowing for better identification and resolution of issues related to each contract.",High,Closed,Enhancement (L2),Bernard,Nagib,2025-04-03,,,
+2025-02-28,"The Electrical Contractor Name needs to be modified for all HDB site locations.
+Include : Company Name + HDB
+
+For the below Contractor Company Names:- 
+
+select * from tbl_contractor_company
+where col_company_name in ( 'Sing Tec','Gim Tian','GlobeLite','SquireMech','Tecly',  'GIMS')
+
+Company Names are used in the FORM 1 & FORM 2 Pages",High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-28,"The Electrical Contracts Number needs to be modified for all HDB site locations.
+Include : Contracts Number + HDB
+ For the contracts
+select * from tbl_contracts where col_contractor_company_id_fk in ( 
+'68DB7B96-1C83-4AAA-BFBD-0E2485AA8C8B' ,
+'2656CFBB-F0D3-4362-AA33-2097F83F4323',
+'550F20AE-B441-4338-AE26-401BCC67A82E',
+'C01C454E-F356-4639-8FD1-841EBE96C6E6',
+'5606C94E-6633-4E10-A588-A8CEDCEA4914',
+'A8E94EE6-3B15-4D61-A78B-A931669C9ADD',
+'671C7CD6-23BD-412C-A52E-CDA14391EB63' 
+)",High,Closed,Request (L1),Prasad,Nagib,,,,
+2025-02-28,"Remove the following obsolete contracts:
+1.	NOT IN USE DE108A-KSH
+2.	DUMMY
+3.	UNKNOWN
+STPL – This contract number should be listed only for administrators
+",High,Closed,Configuration Change (L1),Bernard,Nagib,,,,
+2025-02-28,FORM 2 - EXPORT EXCEL DATA BASED ON THE DATE RANGE SELECTED.  Currently by defaults exports only the previous fault cases only,High,Closed,Application Bugs (L2),Bernard,Nagib,,,,
+2025-02-28,Always prompts this message while saving... 'No Permission.please contact Admin',High,Closed,Application Bugs (L2),Prasad,Nagib,,,,
+2025-02-28,"As spoken. Attached the yellow highlighted cases in the summary esc availability which require changes.
+
+Attached detailed escalator availability report which require omit",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-02-28,"
+Please assist to omit the 2 highlighted reports",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-04-03,Unable to edit Public Feed back form.  Case already saved & tried to edit/modify the open case.,High,Closed,Application Bugs (L2),Kone,Nagib,,,,
+2025-04-03,"MOBILE App - ESCALATOR Maintenance Count shows - 9  .  The details shows only Site Nbr-S131, this site got only 4 Escalators.
+Please check why Maint Count showing 9?",High,Closed,Application Bugs (L2),Prasad,Nagib,,,,
+2025-04-03,Search alarm history page - EXPORT TO DATA TO EXCEL GIVES WARNING MESSAGE,High,Closed,Access Issue (L1),Prasad,Nagib,,,,
+2025-04-03,"LOAD INVENTORY data for LIFT & ESCALATOR, requested by BERNARD LTA.",High,Closed,Request (L1),Prasad,Prasad,,,,Excel data provided by LTA
+2025-04-03,Please assist to omit the cases in highlight.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-04-03,Please kindly assist to remove the highlighted cases. Thank you.,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-04-03,"Please find attached the inventory data for Lift & Escalator. 
+Kindly input this data into the CFEMS V2 database by the end of this week.",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-04-03,Please assist to remove the highlighted case.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-04-03,Please assist to remove the attached highlighted cases,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-05-03,Need your assistance to omit the highlighted cases.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-07-03,Please assist to omit the cases in highlight. - LATE RESPONSE,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-10-03,Form 2 data shows - cases are not yet closed by contractor & actual problem shows data like 'Daily Fault Report',High,Closed,Application Bugs (L2),Bernard,Prasad,,,,Unable to simulate the problem - actual problem data like 'Daily Fault Report'
+2025-10-03,Analog History data is not filtering.  Date Range filter has no data.,High,Closed,Application Bugs (L2),Bernard,Saiful/Nagib,,,,SQL for history data patch script has been provided by Prasad - on 12/03/2025. 
+2025-11-03,"Form 2 shows - ON-TEST flag data,  on-test flag for testing purpose only. ",High,Closed,Access Issue (L1),Bernard,Nagib,,,,
+2025-11-03,Please assist to omit the cases in highlight. - EXCEED REPAIR REPORT,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-11-03," We would like to inquire about the point monitoring at the S021 escalator. 
+It appears to be activated frequently. Could you confirm if this is a genuine fault or a status of activation?",Medium,Closed,Query (L1) ,Bernard,Prasad,,,,
+2025-11-03,Need your assistance to provide the full escalation list for all contracts as of today.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-12-03,"Hi ,Mobile APP shows  20 ESCALATORs on Maintenance for SITE S016.
+SITE 16 has individual key switch group for 10 ESCALATORS  / A1, A2 /  B1,B2 / C1,C2, / D1,D2 /E1,E2.
+Example:-  Every Escalator group with One Key Switch.  FOR A1,A2 - KEY SWITCH ESCALATOR A",High,Closed,Application Bugs (L2),Prasad,Nagib,,,,
+2025-03-13,KEY SWITCH LIFT-  not listing in View Device Alarms/Status page,Medium,Closed,Access Issue (L1),Prasad,Nagib,,,,KEY SWITCH LIFT -Contractor Mapping missing
+2025-03-13,"Please help to check the air-con data on the mobile app.
+The API endpoint seems to be retrieving the data, but the mobile app does not appear to be linked. ",High,Closed,Application Bugs (L2),Prasad,Melvin,,,,"API End point is working, but while clicking the mobile app not displaying"
+2025-03-13,Please assist to omit the cases in highlight.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-03-13,"The POB lifts is scheduled to open to the public with effective from 16 March 2025. Please see below for details.
+
+S528 Tampines Ave 10 / Near The Alps Residences Condo
+POB ID 60070
+Lift Contract :TR389
+
+Electrical Contract: HDB GlobeLite Engineering Pte. Ltd.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-03-14,"Remove all Testing Site / STPL Contracts from CFEMS (lta access)
+",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-14,"Analog Data Export:
+-  Analog data is to be exported to Excel within the specified date range.  –currently missing 
+-  Aircon (Analog Unit is missing) – not all pages got degree Celsius 
+
+To reflect °C in CFEMS mobile app too",High,Closed,Enhancement (L2),Bernard,Nagib,,,,"Done
+1) Data loaded from year 2022 onwrds
+2) Missing Clsius is updated
+Pending
+3) Export to excel 
+4) To reflect °C in CFEMS mobile app too"
+2025-03-14,"CFEMS Data:
+CFEMS data should include records from 2022 onwards.
+--PM Scheduled data from 2022 onwards.
+--Analog data from 2022 onwards.
+--Alarm history data from 2022 onwards.
+--Reports data already provided.
+New item:-
+=>	How to view the past PM Scheduled data - missing",High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-14,"Dashboard – Contract Filter:
+Introduce a contract filter at the top to filter data based on the selected contract number or ALL.",High,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-03-14,"Dashboard - Late Response Report & Exceed Repair Time Report:
+1.  Use past 7 days’ data logic for both reports.
+2.  Sort dates in descending order.
+(Note: The Escalator/Lift Hotspot already uses a 7-day data filter.)",High,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-03-14,"Dashboard- Scheduled Preventive Maintenance (as of Today):
+The Dash chart is incorrect and should follow the mobile app logic:
+Planned - : Total planned tasks as of today.
+On Going: Tasks that match the PM setup as of today and have the key switch currently inserted.
+Completed: Tasks that have been completed.
+
+The donut widget should comprise of 3 segments: Planned, On Going, Completed",High,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-03-14,"Dashboard Page Changes – On The Way Scenario:
+The “On the Way” scenario currently depends on the contractor deployment log entry.
+
+New changes requested:
+1) Display the legend “On the Way” for cases where the duration from the deployment log entry to the key switch is less than 1 hour.
+
+2) Display the legend “Not Yet Reached” for cases where the duration from the deployment log entry to the key switch is more than 1 hour.
+
+3) Create an additional legend labeled “Still Not There.”
+
+Create additional legend “Yet To Arrive” which will slot in between “On The Way” and “Man On Site” 
+“On The Way” will be reflected for cases after deployment log entry where duration is ? 1hr till key switch registered 
+“Yet To Arrive” will be reflected for cases after deployment log entry where duration is > 1hr where key switch is not yet registered ",High,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-03-14,"Daily Fault Report:
+Exporting to Excel shows incorrect data (for example, it displays “Daily Fault Report” in the “Actual Problem” column).",High,Closed,Request (L1),Bernard,Nagib,,,,
+2025-03-14,"TR376 Categorization:
+TR376 should be categorized under LTA, not HDB.
+
+To classify TR376 (Gim Tian) not TR376 (Gim Tian (HDB))",High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-14,"P-Trap Issue:
+For cases where the passenger is not detected (false alarms), consider linking to CCTV for verification.?
+
+SJ to explore other P-Trap diagnostic conditions for e.g., load sensor detected weight + lift door not opening",High,Open,Enhancement (L2),Bernard,Nagib,,,,
+2025-03-14,"Improving CFEMS Reports – 
+
+Overlapping Cases:-
+The system must be capable of identifying overlapping cases and should use the longest downtime when calculating downtime in the Availability Summary Report, Late Response Report, and Exceed Repair Time Report.
+
+- To filter out those alarms which occurred within the 1st triggered alarm Set & Clear Date 
+- To filter out those alarms which occurred within the key switch Set & Clear Date 
+- To monitor and see the generated report for any other conditions to include for filtering ",High,Closed,Enhancement (L2),Bernard,Nagib,,,,Already deployed to LTA..testing is on-going by LTA
+2025-03-14,"The POB lifts is scheduled to open to the public with effective from 16 March 2025. Please see below for details.
+
+S532 Tampines Ave 10 / Near The Alps Residences Condo
+POB ID 60070
+Lift Contract :TR389
+
+Electrical Contract: HDB GlobeLite Engineering Pte. Ltd.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-03-18,"Can check for below case for site S024 Sengkang Square/ Compass Heights Esc E1 for details report we are able to see Step Upthrust and Escalator fault which triggered at the same timing of 08:18 but cleared time is different. 
+We would like to know the logic SJ used to decide which fault to be reflected for all the late response/ exceed repair timing cases",Medium,Closed,Query (L1) ,Winston Chua,Prasad,,,,Late response is allowable time is 1 hours. 
+2025-03-19,Able to remove the highlighted from summary escalator availability report starting Mar 2025? Double entry of equipment.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-03-19,"The POB lifts is scheduled to open to the public with effective from 22 March 2025. Please see below for details.
+
+S186 Woodlands Ave 7 near Blk 708
+POB ID 52372
+Lift Contract :TR389
+
+Electrical Contract: Guthrie Engineering (S) Pte Ltd",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-03-19,"Lift & Escalator Inventory Data
+There is slight amendment to lift information for S147 Bukit Batok Central infront of Bukit Batok CC / near Blk 621.
+
+Please see the updated file",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-20,"Below is some information to assist you in closing the cases in CFEMS: 
+
+•	For electrical alarms paged out for HDB sites, please verify with the LTA OIC for rectification details before closing the case. 
+•	For electrical alarms paged out for the following 6 sites, the case can be closed as 'Case closed by MSO' once the alarm is cleared.
+
+S/N	Contract	Site Number	Location
+1	ER439
+	S103	Tampines Ave 5/Blk 940
+2		S106	Tampines Ave 4 /Blk 245/near Tampines MRT station
+3		S123	Tampines Avenue 2 near Blk 271
+4	TR389	S149	Pasir Ris Drive 1 near Blk 425/ Blk 115
+5		S165	Pasir Ris Drive 1 near Blk 442/ Blk 104
+6		S175	Tampines Avenue 1 near Temasek Poly / Blk 890B",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-21,"Please see the new email for the user name at guth@engr2 for our patrol team.
+
+ ",Medium,Closed,Request (L1),Guthrie,Prasad,,,,
+2025-03-23,"ITSC user unable to login, please assist on the following account",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-03-24,DVR Count not correct in the main dashboard page,High,Closed,Enhancement (L2),Prasad,Nagib,,,,"DVR count is correct, it belong to Chevaliar"
+2025-03-24,"We can make an exception for the CFEMS contractor to register this Gmail address itscoccfc@gmail.com specifically for ITSO usage if it is more convenient for your FC colleagues.
+
+@Prasad (Surbana) @Lim Lye Bee (Surbana) Please assist and update once the user account has been created. Can we use lta@itso as the username?",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-24,"My account was also locked due to 3 failed login attempted by the previous FC. 
+faris@itsc",Medium,Closed,Login Issue (L1),ITSC,Prasad,,,,
+2025-03-25,Please assist to create this CFEMS user for Otis.,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-26,"Testing of UPS ROOM HYDROGEN SENSOR ALARM arranged on 28th Mar 2025, Friday morning 10AM.
+
+please configure below point to system.",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-03-28,Please assist to omit highlighted cases for the 3 reports.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-02-04,"ITSC has informed us that the following two alerts appeared on the desktop screen this morning after performing a page refresh. 
+The case was created on March 30th but only appeared now.
+-- 2nd case reported again on 16/04/2024",High,Closed,Others (L1),ITSC,Prasad,,,,
+2025-02-04,Please assist to remove the highlighted case.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-02-04,"The alarm was on 30th March 2025, alarm only came in when I just refreshed the page",High,Closed,Others (L1),ITSC,Prasad,,,,Our technical team has confired that there are no issues with the page auto-refresh. 
+2025-02-04,"Please check the filter issue on the Search Alarm History page.
+The ""Site Nbr"" column is not displaying the list when clicked..",High,Closed,Enhancement (L2),Prasad,Nagib,,,,ER365 - has been changed TR287
+2025-02-04,Dashboad filter - Filter only LIFT/ESCALATOR device category Contract Nbrs,High,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-02-04,Live Operations - Maintenance count is wrong,High,Closed,Application Bugs (L2),Bernard,Nagib,,,,
+2025-03-04,Please find the highlighted for your omission.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-03-04,Please assist to remove the highlighted cases.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-04-04,Please assist to remove the attached highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-04-04,"Please assist to remove the attached highlighted cases.
+Late & availability reports",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-07-04,Please assist to remove the attached highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-07-04,"One user, Mohamed Shamsuri, is unable to login to the mobile app with his current password. Error message shown was that his account has been locked.
+Thank you.
+Able to help him unlock his account and reset his account password? User as below:
+
+Regards,
+Jucheng",Medium,Closed,Request (L1),OTIS,Prasad,,,,
+2025-11-04,"Kindly refer to the screenshots , the following case was received on 11th April 25 at 1924hr but no cases show in new case(CFEMS) after we received the message in tab and
+after 10mins we received voice call in tab,then only new case can acknowledge in CFEMS system.
+Kindly advise.",Medium,Closed,Others (L1),Chevaliar,Prasad,,,,
+2025-11-04,"Key swith Escalator maintenance, faults are not masked. Issues with key switch escalator ",High,Closed,Others (L1),Bernard,Prasad,,,,
+2025-04-21,Please find the attached for your omission. ,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-04-23,Please assist to remove the highlighted case.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-04-25,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-04-25,"The POB lifts is scheduled to open to the public with effective from 28 April 2025. Please see below for details.
+
+S187 - Jalan Bukit Merah near SMF Institute of Higher Learning / Blk 120
+POB ID 51454
+Lift Contract :TR389
+
+Electrical Contract: Fonda Global Engineering Pte Ltd (Central Zone)
+
+For LTA officers escalations, please include the below officers numbers. 
+LTA1	Winston Chua, 0-15-30	9295 7362
+LTA2	Cheung Kai Hong, 15-30	9786 6450",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-02-05,Please kindly help to remove the highlighted items as indicated below for the 2 reports. Above attached are the reports for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-05-05,Please assist to omit highted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-05-05,Please assist to remove the highlighted cases.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-08-05,S020 - Tanjong Katong Rd/ City Plaza to be mapped to contract number TR287. Do not mapped it to contract number TR390.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-09-05,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-09-05,Please find the attached file for your omission for the highlighted cases.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-09-05,Need your assistance for the omission of 1 case.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-09-05,For amendment for late response and exceed repair time,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-10-05,"I would like to inform that there are no sound alert coming from the CFEMS website when case come in. 
+
+The below is the affected case.  Please kindly assist, thank you.",Medium,Closed,Request (L1),Chevaliar,Prasad,,,,
+2025-05-16,Please assist to omit highlighted cases after verification from cctv,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-05-19,"The POB lifts is scheduled to open to the public with effective from 20 May 2025. Please see below for details.
+
+S524 - Tampines Ave 1 / Near Blk 806
+POB ID 51454
+Lift Contract :TR389
+
+Electrical Contract: TBC
+
+For LTA officers’ escalations, please include the below officers’ numbers. 
+LTA1	Winston Chua, 0-15-30	9295 7362
+LTA2	Cheung Kai Hong, 15-30	9786 6450",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-05-21,Unable to login in.  Please assit. ATS Call centre,Low,Closed,Login Issue (L1),ATS,Prasad,,,,
+2025-05-23,Please find the attached for your reference. To omit the cells in highlight.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-05-26,"The POB lifts is scheduled to open to the public with effective from 28 May 2025. Please see below for details.
+
+S188 - Jurong Gateway Road / Near Jurong East MRT Pick-Up Point
+POB ID 55050
+Lift Contract :TR389
+
+Electrical Contract: Fonda Global Engineering Pte Ltd (West Zone)
+
+For LTA officers’ escalations, please include the below officers’ numbers. 
+
+LTA1	Winston Chua, 0-15-30	9295 7362
+LTA2	Cheung Kai Hong, 15-30	9786 6450
+
+",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-05-26,CFEMS always disconnected and not auto-refreshing,High,Closed,Others (L1),ITSC,Prasad,,,,Looks like Megapop connection is not stable. Also the above prompt will appear whenever there is a slight network distruption.  I will escalate to our management team for further actions
+2025-05-27,"Please assist to remove the highlighted cases.
+Noted that there are still quite a number of cases that have key switch but are not omitted based on the two conditions for availability report filtering. ",Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-05-28,Please assist to amend the following.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-05-29,"Please find the attached for your reference. For your assistance, to omit and reinstate the cases in highlight.
+",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-05-29,Please kindly help to remove the highlighted items as indicated below for the 2 reports. Above attached are the reports for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-05-29,Please assist to remove the highlighted row.,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-05-30,"Please find the attached for your reference. For your assistance, to omit the cases in highlight.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-05-30,Please kindly help to remove the highlighted items as indicated below for the report. Above attached is the report for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-05-30,"Can I check why 6th of August maintenance schedule is in red.  Today is 5th August, yet to overdue?
+
+Findings:-  The existing CFEMS design computes planning schedule data for the entire month. It needs to be adjusted to calculate data only up to the current date",Medium,Closed,Enhancement (L2),Kone,Nagib,,,,The existing CFEMS design computes planning schedule data for the entire month. It needs to be adjusted to calculate data only up to the current date
+2025-02-06,Please kindly help to remove the highlighted items as indicated below for the 2 reports. Above attached are the reports for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-03-06,Please assist to omit yellow highlighted. For the green highlighted able to amend the clear time as per my input?,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-04-06,Please assist to remove the highlighted cases.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-05-06,"The POB lifts is scheduled to open to the public with effective from 07 June 2025. Please see below for details.
+
+S190 - Still Road South near Tao Nan Sch / Marine Parade CC 
+POB ID 50353
+Lift Contract TR389
+
+Electrical Contract: TR412E - ATS Traffic Pte Ltd (East Zone)
+
+For LTA officers’ escalations, please include the below officers’ numbers. 
+
+LTA1	Winston Chua, 0-15-30	9295 7362
+LTA2	Cheung Kai Hong, 15-30	9786 6450",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-10-06,"Please see below late response for month of May. Please omit as maintenance starts on 01 Jun 2025.
+
+S/N	Contract	Site	Address	Equipment Fault	Equipment No	Breakdown (Fault) Date	Clear Date	Time Exceeded Day	Remarks
+10	TR389	S524	Tampines Ave 1 / Near Blk 806	(Lift 1) - Door Closing Problem	LIFT 1	20/05/2025 18:40	20/05/2025 19:52	0 day	0 hr	12 min	omit. commence maintenance on 01 Jun
+											
+
+",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-10-06,Please assist to omit the highlighted cases,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-10-06,Please assist to omit the yellow highlighted cases and for the green lighted to change the set and cleared timing.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-10-06,Please find the attached for your processing. To remove the entries in highlight.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-11-06,Currently facining issues with CFEMS. Unable to login,High,Closed,Login Issue (L1),OTIS,Prasad,,,,API authentication issue
+2025-06-16,"Please review for your amendments, please.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-06-16,"CFEMS system to enhance- to support uploading multiple files — up to 4 files, each with a size limit of 50 MB.",High,Closed,Enhancement (L2),Bernard,Nagib,2025-08-07,,,
+2025-06-17,"We have a new colleague Randhir who just join us recently.
+
+Would you be able to assist to create a log in for him for the new cfems system. Zhong, David ",Medium,Closed,Request (L1),OTIS,Prasad,,,,
+2025-06-18,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-06-20,Provide Maintenance SLA duration chart,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-06-20,Please find the attached for your processing. To remove the entries in highlight,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-06-23,"The CFEMS platform hanged 5 minutes ago,  Have closed the web browser and relauch the browser and application. The login website is not able to load.  Please check from your remote end and advise ",High,Closed,Performance Issue (L2),ITSC,Prasad,,,,"feedback from ITSC, it back to normal after few hours."
+2025-06-25,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-06-26,"LTA requested to turn on CFEMS for S508 with immediate effect, and Yusnor will power on the system on today afternoon 2PM, please get backend team to standby & support (IP as below), M&E contractor is Guthrie.
+",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-06-27,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-06-30,Please assist to omit yellow highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-06-30,Please find the attached for your processing. To remove the entries in highlight.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-02-07,Please find the attached for your processing. To remove the entries in highlight.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-02-07,Please assist to remove the highlighted cases in blue and check the timing for those highlighted in yellow.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-02-07,Please remove the highlighted case. Thank you. ,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-03-07,Please kindly help to remove the highlighted items as indicated below for the 2 reports. Above attached are the reports for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-04-07,"We have a new colleague Cheryl Toh Customer Care Manager who just join us recently.
+Please assist to create a log in for her for the new cfems system.
+Thank you
+Best regards.
+Randhir Singh",Medium,Closed,Request (L1),OTIS,Prasad,,,,
+2025-07-07,"Can forward to me all the M&E inventory lists (including electrical portion) that programmed to which TR412 contractors.
+
+Will inform the OIC to scan through and confirm no wrong contractor assigned which we found out on some cases.",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-08-07," M&E sites for TR412:
+Checked and amendments for all zone as follows:
+Site_nbr	Location	Zone	contract_nbr	Contractor
+S172	Bendemeer Road / Bendemeer Primary School	C	TR412C	Guthrie
+S177	Buangkok Green Near Blk 968 / 987B	N	TR412N	Sing Moh
+S150	Hougang Ave 2 / near Blk 634 / Bowen Secondary	N	TR412N	Sing Moh
+S148	Hougang Ave 2 / near Blk 708 / Parkwood Collection	N	TR412N	Sing Moh
+S124	Buangkok Green near Blk 579	N	TR412N	Sing Moh
+S101	Upper Serangoon Road near Potong Pasir MRT/Blk 103	E	TR412E	ATS
+S174	Upper Serangoon rd near Blk 1 Lor Lew Lian	E	TR412E	ATS
+S501	Seng Kang East Road Near Blk 293C	E	TR412E	ATS
+S502	Sengkang East Road near Blk 261 / Sengkang General Hospital	N	TR412N	Sing Moh
+S143	Alexandra Road / near Alexandra Hospital / Blk 125	C	TR412C	Guthrie
+S157	AYE / LP72A / NUH	C	TR412C 	Guthrie
+S188	Jurong Gateway Road / Near Jurong East MRT Pick-Up Point	W	TR412W	Sing Moh
+",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-09-07,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-09-07,Please add and create the account for this new user for TR412N.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-09-07,Please find the revised escalation list for your actions.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-07-16,"Unable to acknowledge new fault cases using the CFEMS application on  16th July 2025 - reported by Chevaliar Call Centre
+
+The issue occurred after the scheduled maintenance (9.30 pm) on the CFEMS application on 16th July 2025.
+
+The planned activities Notes:-
+- Applying the latest security patches
+- Updating third-party packages and dependencies.",High,Closed,Application Bugs (L2),Chevaliar,Nagib,,,,"From Saiful, REDIS Cache responding very slow.
+BD team is already fixed. "
+2025-07-17,"My account has been locked. Can you unlock? 
+
+Best Regards,
+Cyril Tee",Medium,Closed,Request (L1),Kone,Prasad,,,,
+2025-07-21,Pease assist to omit highlighted.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-07-22,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-07-23,Please assist to omit highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-07-24,Please assist with registering new users for TR412N and note the date of addition.,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-07-28,Please find the attached for your omission.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-07-30,Please assist to omit the highlighted cases.,Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-07-30,Please kindly help to remove the highlighted items as indicated below for the report. Above attached is the report for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-07-30,"Kindly register escalator technician Sharizuan Rosaini for the CFEMS user.
+
+His email is sharizuan.rosaini@kone.com",Low,Closed,Request (L1),Kone,Prasad,,,,
+2025-07-31,"Why the Inventory for – PUMP & MECH VENT devices are appearing as duplicates.
+",High,Closed,Application Bugs (L2),Prasad,Nagib,2025-07-08,,,Bitmap table sql to filter only DA points. Duplicates has been removed.
+2025-02-08,Please remove the highlighted case. Thank you. ,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-04-08,Please assist to remove the highlighted cases in blue and check the timing for those highlighted in yellow.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-04-08,Unable to edit Public Feed back form.  Case was already closed.,Medium,Closed,Request (L1),XJ,Prasad,,,,"Once a case is closed, only the columns under the 'Closed Case' tab can be edited. Fields such as Creation Date and Acknowledgement Date cannot be modified."
+2025-05-08,For your processing of the highlighted cases.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-05-08,Please assist to remove the highlighted cases.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-06-08,"Please assist to create user for the following TR412E personnel: 
+
+Iman – CF Electrical Engineer will onboard 11/8/25 Monday
+Iman@atstraffic.com.sg
+Mobile: 9115 6960
+",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-07-08,Please send updated CFEMS User Registration List,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-07-08,"Outstanding Dashboard development for Aircon, Mech Vent, Fire Systems & CFEMS(RTU)",High,Closed,Enhancement (L2),Bernard,Nagib,,,,In-Progesss
+2025-08-08,"Can you share what is my user name..sees like cannot remember.
+Azman , ATS",Low,Closed,Request (L1),ATS,Prasad,,,,
+2025-08-08,"Mr Aqil and Mr Ridhwan Roslan will replace Mr hadi and Mr Wadi.
+Please create login credential for CFEMS.
+Willowglen.",Low,Closed,Request (L1),Willowglen,Prasad,,,,
+2025-08-08,Aanalog data for Site S015 & S016 showing the invalid Contract Numbers. ,High,Closed,Application Bugs (L2),Bernard,Nagib,2025-08-08,,Mobile App,"Equipment-Contractor mapping is correct, but still appears wrongly in mobile app"
+2025-11-08,"Unable to get the OTP, tried few times.
+Saravanan from Guthrie",Low,Closed,Query (L1) ,Guthrie,Prasad,,,,Otp email went to his junk box
+2025-11-08,"Maintenance planning schedule data for 8th August 2025 shows as overdue, even though the maintenance has been completed.
+
+Randy from Kone.",Low,Closed,Query (L1) ,Kone,Prasad,,,,The existing CFEMS design computes planning schedule data for the entire month. It needs to be adjusted to calculate data only up to the current date
+2025-11-08,"Case no  - A252231249-004914, acknowledged few times but keep sending the SMS alterts for acknowledgment.
+Any issues with SMS",Medium,Closed,Query (L1) ,Bernard,Nagib,,,,Waiting for the next new alerts
+2025-12-08,"From Saravanan,  
+Please see below our new staff to add in SMS and CFEMS Application. 
+SMS Escalation User List (No limit for recipients except PM) Please use official company email only.
+S/N	First Name	Last Name	Company	Contract Number	SMS Role Name	SMS Mobile Number	Email
+1	Aaron	Davis	Guthrie Engineering	TR412C	En
+gineer	93402557	      aaron.davis@guthrie.com.sg                 
+",Low,Closed,Query (L1) ,Guthrie,Prasad,,,,
+2025-08-16,"SMS was triggered wrongly for the test cases created for Site S192. The SMS was triggered after activating the SMS flag. There seems to be a bug in the SMS triggering API, because test-mode cases should not have been triggered.",High,Closed,Application Bugs (L2),Prasad,SendQuick,,,,
+2025-08-18,"No SMS found for Site S016- StairLift fault cases.
+From Saravanan, Gutherie,",Medium,Closed,Performance Issue (L2),Guthrie,Prasad,,,,"Unable to simulate the problem. For new cases, SMS is being delivered"
+2025-08-19,"Please assist to remove the highlighted cases.
+Winston",Medium,Closed,Request (L1),Winston Chua,Prasad,,,,
+2025-08-19,"Site S127 has been out of operation since 1st August 2025.
+Please remove it from the Maintenance Planning Schedule for 5th August 2025 and all future months.",Medium,Closed,Request (L1),Chevaliar,Prasad,,,,
+2025-08-19,Please kindly help to remove the highlighted items as indicated below for the report. Above attached is the report for your reference.,Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-08-19,"Forget CFEMS User id and Password of Mr. Iman ATS,   
+requested by Kai Hong, LTA",Low,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-08-20,"Input Mr Dermawan and remove Mr Azman as lead engineer, correct? 
+Company: ATS Traffic Pte Ltd
+Name: Dermawan – CF Lead Engineer
+Email: dermawan@atstraffic.com.sg
+Mobile: 9880 8675",Low,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-08-20,"Close all open alert cases of HDB contractor site locations.
+Site No: S516",Low,Closed,Request (L1),Bernard,Prasad,,,,
+2025-08-22,"Error while to Inventory page for Lift PTO date chagne.
+""Input contains potentially unsafe content""
+Please disable any validation applied to this column. 
+LTA has started complaining, please treat this as a high priority 
+Findings:- The error “Input contains potentially unsafe content” is being raised because your input contains characters and patterns that validation frameworks (ASP.NET / EF / SQL Provider) often flag as unsafe.",High,Closed,Application Bugs (L2),Winston Chu,Nagib,,,,
+2025-08-22," The key switch at S016 was turned on for more than 5mins for Anti Malaria works.
+However, it was not detected under the maintenance monitoring and affected multiple entries. Please assist on this. ",High,Closed,Configuration Change (L1),Seetoh,Prasad,,,,Bitmap - Missing  ME Key Switch mapping.  Fixed now.
+2025-08-25,"Site S043, 2 pump bits are made to obsolete. But still reflecting these bits in the application.
+Findings:-  Obsolete falg not working properly.",High,Closed,Application Bugs (L2),Winston Chu,Saiful,,,,
+2025-08-28,"Hi Prasad,
+
+Please assist to remove the highlighted cases in blue and check the timing for those highlighted in orange.",Low,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-08-29,Please assist to remove the highlighted cases.,Low,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-08-29,Please find the attached highlighted for your omission.,Low,Closed,Request (L1),David Chu,Prasad,,,,
+2025-08-29,Please kindly help to remove the highlighted items as indicated below for the report. Above attached is the report for your reference.,Low,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-02-09,Site renaming. Slight amendment. SITE NO-S537,Low,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-09,"
+Please remove the highlighted case. Thank you. ",Low,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-02-09,I missed out 1 more. Need your help to remove.,Low,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-02-09,Pls assist to remove highlighted cases.,Low,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-02-09,3.	The Car Call Button is on 12:45:35 and Key Switch on 13:16:01. The total duration is 30 mins 26 sec. Is this supposed to be round up to 31 mins or round down to 30 mins?,High,Closed,Application Bugs (L2),Seetoh,Nagib,,,,
+2025-02-09,"For your assistance, please.",Low,Closed,Request (L1),David Chu,Prasad,,,,
+2025-02-09,Our filed engineer Sankaran Shrinivasan cannot login to CFEMS. Kindly help. He is also in the email loop. You can reach out to him at 92379307 if any clarification is required.,Low,Closed,Request (L1),Sing-Moh,Prasad,,,,
+2025-02-09,"Hi Anna, Again I forgot my password for CFEMS. From Shrini",Low,Closed,Request (L1),OTIS,Prasad,,,,
+2025-03-09,"Please help to configure CFEMS Monitoring Point for UPS, points list attached, thanks.
+
+Lye Bee LIM ",High,Closed,Configuration Change (L1),Lye bee,Prasad,,,,
+2025-03-09,"Regarding the RTU Comm Failure faults, can the Team discuss and propose an improved visualization approach for the CFEMS dashboard?
+
+Also, is it accurate to attribute these failures to CFEMS faults? It appears that most RTU COMM FAILURE events are auto-cleared, likely due to signal coverage issues or heavy crowd presence around the RTU vicinity.
+
+Our expectation is that only related faults by CFEMS should be displayed in the fault history graph.",Medium,Closed,Enhancement (L2),Bernard,Prasad,,,,
+2025-05-09,Request your assistance to check my login password details as I have already reset the password however no reply to my mailbox on the password reset.,Medium,Closed,Request (L1),ATS,Prasad,,,,
+2025-05-09,How to submit EOT for unclear cases,Low,Closed,Request (L1),Willowglen,Prasad,,,,
+2025-05-09,Please be informed that we received the below cases trigger from CFEMS however there is no alert message and sound send through the tablet and there is also a delay. Kindly help to look into this asap.,High,Closed,Request (L1),Chevaliar,Prasad,,,,"Did not find any issue with the SMS notifications, and I also noticed that the case was acknowledged immediately.
+We will continue to monitor this issue closely and keep you updated if any further observations or actions are required"
+2025-08-09,"Understanding that Mr Azman has left ATS, kindly remove Mr Azman and his account from the CFEMS system. Thank you.",Low,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-09-09,"How is CFEMS programmed for the computation of response time?
+Noticed that all timings are now rounded down as long as it is <=59 seconds.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-10-09,"One of our team members, Nafis (addarulnafis.mohdhairi@otiselevator.biz)  tried logging into CFEMS but his account shows to be locked. Could you help him resolve this issue?",Low,Closed,Request (L1),OTIS,Prasad,,,,
+2025-10-09,"Can assist to check the CFEMS as I am unbale to go and access the website?
+Please advise",Low,Closed,Request (L1),ATS,Prasad,,,,
+2025-11-09,"Please see the below information for your reference:
+
+Name and Scope of Company (Electrical)	Name of Contact Person (Electrical)	Handphone Nos (Electrical)	HDB Engineer 	HDB Engineer Contact Number
+ Union Contractors (S) Pte Ltd	Vaiju 	 8409 4066	 Khong Yew Cheong	94383854 
+
+Lift Contract: TR389
+Electrical Contract: Union Contractors (S) Pte Ltd",Medium,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-12-09,Query on Planned Maintenance.Can we unchedked the red color ones? Can we change to today dates?  ,Low,Closed,Request (L1),ATS,Prasad,,,,
+2025-12-09,Ats call centre - account ats@cc is locked out.,Medium,Closed,Request (L1),ATS,Prasad,,,,
+2025-09-16,"We would like to link up with your side under CFEMS V2 our monthly maintenance checklist from our tablet into your system directly.
+
+Kindly advise when is your suitable time to discuss on this matter.
+
+Our IT dept Mr LimTY is in this email loop.
+
+",Medium,Open,Enhancement (L2),Chevaliar,Prasad,,,,
+2025-09-16,"
+Please see attached list of electrical contact details in column H for HDB POB lifts and update the escalation accordingly.",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-09-16,"We found that one of the alerts triggered on 20/09/2025 at 13:22 did not send the SMS. 
+Could you please check if there were any issues during the above date and time?",Medium,Closed,Others (L1),Willowglen,Prasad,,,,
+2025-09-26,LTA OIC- SMS Escalation  Changes-new updates for all contracts,High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-09-26,Refer to the escalation list below and verify it is correct.,Low,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-10,Please assist to omit yellow highlighted cases.,Low,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-02-10,Please assist to remove the highlighted cases.,Low,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-02-10,Yes to be omitted too. Forget to change to yellow. ,Low,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-02-10,New Site naming -S196 Lower Delta Road near Blk 106 / Cendex Centre,Low,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-10,Please assist to omit attached yellow highlighted and reinstate the below which I accidently asked to omit case.,Low,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-02-10,"You missed out to omit one yellow highlighted case for detailed lift availability.
+
+Please also assist to omit one yellow highlighted case for late response as maintenance starts on 1st October 2025.",Low,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-02-10,Please remove the highlighted case. Thank you. ,Low,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-03-10,"Please kindly help to remove the highlighted items as indicated below for the report. Above attached is the report for your reference.
+Please kindly help to remove the highlighted items as indicated below for the report. Above attached is the report for your reference.",Low,Closed,Request (L1),Kai Hong,Prasad,,,,
+2025-06-10,Please find the following files for your omission. ,Low,Closed,Request (L1),David Chu,Prasad,,,,
+2025-06-10,Please assist to remove highlighted cases.,Low,Closed,Request (L1),Bernard,Prasad,,,,
+2025-06-10,"As spoken to Lye Bee, please amend the description for this alarm page out accordingly.
+
+Current: CCTV POWER STATUS – DC 
+New: CCTV DC POWER FAIL",Medium,Closed,Request (L1),Bernard,Nagib,,,,
+2025-06-10,"I don’t think your SMS is functioning as intended. 
+As discussed, please review the differences between the page-outs from 9782 7295 and 8028 3975. 
+What is the purpose of sending a page-out to the Authority that mentions an alarm and requests acknowledgment, without indicating whether the alarm has already been acknowledged?",Medium,Closed,Configuration Change (L1),Bernard,Prasad,,,,"CFMS SMS Flow has been updated in Production for Closure SMS.
+Unlike the initial business logic, from now on, whenever a user acknowledges any case through any medium (e.g., SMS, Voice, or UI), a Closure SMS will be dispatched to all related users.
+Please verify the changes."
+2025-06-10,"CFEMS case cant close. Pleae check
+Kannan from XJ",Low,Closed,Request (L1),Prasad,Prasad,,,,"It’s a status case, no need to close"
+2025-08-10,"When can this workflow be implemented in the cloud SMS system? 
+Also, will all SMS notifications now be sent from 9782 7295 instead of 8028 3975?",Medium,Closed,Configuration Change (L1),Bernard,Prasad,,,,
+2025-08-10,"We would like to schedule for the training to familiarise with CFEMS system on 16/10/2025 afternoon at 3pm. 
+We would like to inform you of our newly joined Engineer, Mr Thinish with email address thinish@atstraffic.com.sg 
+Could you create CFEMS account for Mr Thinish? Thank you. ",Low,Closed,Others (L1),ATS,Prasad,,,,
+2025-09-10,Check with you if it is possible to change this header description to Arrival Date for Late Response Time Report?,High,Closed,Enhancement (L2),Bernard,Nagib,,,,
+2025-09-10,"Reuben here just now I called anout the CFEMS issue. Do you have any updates?
+S133 & S134 shows worng overdue status.",High,Closed,Configuration Change (L1),Sing-Moh,Prasad,,,,
+2025-10-10,"Duplicate maintenance schedule’s - Singmoh (TR412N) for Site S134 & S133
+
+Contractor reported:-
+The monthly maintenance was originally scheduled for 7th October 2025, but later rescheduled to 10th October 2025.
+But the maintenance for 7th October 2025 still appears as overdue.
+
+Please investigate and remove the overdue maintenance entry.",High,Closed,Configuration Change (L1),Prasad,Prasad,,,,
+2025-10-10,"Currently: When Process button is clicked, CFEMS track the maintenance planned date whether is there any key switch inserted for XX duration. If don’t have, it will reflect overdue.
+Moving forward: Process button will be removed. 1st day of each new month, CFEMS will automatically track the maintenance key switch for previous entire month (Calculate key switch duration from 1st - 31st) and reflect Completed / Overdue respectively.
+
+Currently: Ad-Hoc Maintenance & Extension Of Time Maintenance will route to LTA for approval
+Moving forward: All will be auto approved don’t need to route for LTA’s approval  
+*Extension of time for alarms will not be auto approve",High,Closed,Enhancement (L2),Bernard,Prasad,,,,
+2025-10-13,"Hi Weng Haur,
+ 
+I can view only the SMS delivered data at the moment. I don’t see any logs for voice calls or incoming SMS data in the application.
+ 
+Currently, I can view only the SMS delivered data. I don’t see any logs for voice calls or incoming SMS data.
+We’ll need these details from the SendQuick end as well to cross-check and verify the data.  Thanks.",High,Closed,Others (L1),Prasad,SendQuick,,,,
+2025-10-14,"Please help to configure CFEMS Monitoring Point for UPS, points list attached, thanks",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-15,"Sorry, it’s under East. Had confirmed with our electrical colleague.
+
+Lift Contract Nbr : TR389 (KONE)
+Electrical Contract Nbr: TR412E (ATS)
+LTA Id: POB 50419",Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-10-16,"Please create site / buildings / lifts, thanks.
+S196 Lower Delta Road near Blk 106 / Cendex Centre",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-16,"Please create site / buildings / lifts, thanks.
+S197 Punggol Road near Blk 231 / Blk 126A",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-16,"Please create site / buildings / lifts, thanks.
+S198 Upper Bukit Timah Road / Cheong Chin Nam Road / near Sim Lian Building",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-16,"Hi there! Filzah from KONE here, Sorry to message this early but I believe there's a newly handed over POB Lift that is not pinned correctlly in the map.  It should be the POB close to Hougang MRT and Holy innocents High School.  Hope you can assist to rectify this. Thank you.",Medium,Closed,Request (L1),Kone,Prasad,,,,
+2025-10-17,"Please create site / buildings / lifts, thanks.
+S199 Ang Mo Kio Ave 5 near Blk 150 / Yio Chu Kang Secondary School",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-18,"Please create site / buildings / lifts, thanks.
+S200 Yishun Ave 2 near Blk 158 / Blk 220",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-19,"Please create site / buildings / lifts.
+S203 Hougang Ave 3 near Kim Chuan Depot Extension / SBS Transit Hougang Depot",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-20,"Please create site/Buildings/Lifts (2 x Kone lift).
+ S201 SENGKANG EAST DRIVE NEAR BLK 119A (CFEMS System for CF202A)",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-21,"During the LTA review meetings, they requested modifications to the maintenance module in the ‘Creation’ and ‘Monitoring’ pages. 
+Let’s discuss this in detail.",High,Closed,Configuration Change (L1),Prasad,Prasad,,,,
+2025-10-22,"Please generate an entire bit map list on your end and find out which are not ‘live’ monitoring ones.
+For e.g.,
+
+FOGROD CABLE FAULT
+WIRING / CLEANING FAULT
+PROBE SENSOR POWER
+FOGROD PANEL TRIP
+RADAR SENSOR POWER",High,Closed,Others (L1),Bernard,Prasad,2025-10-27,,,In-Progesss
+2025-10-24,"Please assist to unlock 
+Kone@engr5
+ 
+It's locked.
+ ",Low,Closed,Request (L1),Kone,Prasad,,,,
+2025-10-28,Please share me the link in playstore app for CFEMS Mobile phone?,Low,Closed,Request (L1),Sing-Moh,Prasad,,,,
+2025-10-29,"Site 006, Holland Road / Queensway / Farrer Road, required to add another 3 points, revised points list attached, please help to configure backend, thanks.",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-30,"Please assist to omit highlighted in yellow for the three (3) attached reports.
+
+For the detail lift availability reports highlighted in green would require amending the start time from 06:16 to 07:16
+",Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-10-30,"Please add below point, thanks.
+
+PROBE SENSOR POWER	DA	DI8-11	LMD2	Status Invert
+= Yes	",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-10-31,"Hi Prasad, Im outside currently.  Can ask for your help to check the CCTV?
+2 elderly lady stuck in the Lift. - site name Hougang Ave 2/B634",High,Closed,Request (L1),David Chu,Prasad,,,,
+2025-02-11,Please remove the highlighted case. Thank you,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-02-11,Please remove the highlighted case,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-03-11,Please assist to omit yellow highlighted cases.,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-04-11,One of the row was missed out. Please remove the highlighted case.,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-04-11,Please assist to omit yellow highlighted case for availability and exceed repair time.,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-04-11,"S195 Tampines Ave 2 near Blk 206 / Blk 285 opening on 08th Nov 2025.
+
+ please enable SMS.",Medium,Closed,Request (L1),Lye bee,Prasad,,,,
+2025-04-11,Please assist to remove the highlighted cases,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-04-11,"URGENT
+
+These are actual alarm EOT, why is this auto approved? ",High,Closed,Enhancement (L2),Bernard,Nagib,,,,Due to newly added enhancement 
+2025-05-11,For your omission and reinstatement of 1 case. ,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-09-11,"Please assist to apply new CFEMS account for my colleague, and to enable him to receive texts alerts for TR389 matters. 
+
+Full Name: Muhd Razid Bin Missary
+Email Address: BinMissary.MuhdRazid@KONE.com
+HP Number: 97297829",Medium,Closed,Request (L1),Kone,Prasad,,,,
+2025-10-11,"For Site S086 (Boon Lay Way / Jurong Gateway / Near Blk 201), more than 81 cases have been triggered since Thursday, 7 Nov 2025.
+We have checked with the technician and confirmed that the lift is OMS due to a motor bearing fault, which requires follow-up action. (Please refer to the screenshot below for details.)
+I would appreciate your assistance in clearing the 81 outstanding cases accordingly.",High,Closed,Request (L1),Chevaliar,Prasad,,,,
+2025-10-11,"Can I check what is my current role?
+
+Best Regards,
+Cyril Tee",Low,Closed,Request (L1),Kone,Prasad,,,,
+2025-11-11,please create building / ESCALATOR and configure monitoring points.,Medium,Closed,Configuration Change (L1),Lye bee,Prasad,,,,
+2025-11-11,"Can update the newest username to be ENGR and to move me to PM. Thank you. 
+
+Best Regards,
+Cyril Tee",Low,Closed,Request (L1),Kone,Prasad,,,,
+2025-11-14,Please find the below entry for your amendment. This is during September’s late response. There seems to be a minor discrepancy between the calculation of time. It should be 3 mins instead of 2 mins.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-11-17,Need your help to add David Chu into the CFEMS escalation for TR412C & TR412W from 13/11 to 17/11,Medium,Closed,Request (L1),Bernard,Prasad,,,,"No discrepancies were found.
+Alarm case id is A252491658-297837. 
+
+It was set at 2025-09-06 16:58:43.670  and 
+arrival date is 2025-09-06  18:01:02.260 . 
+
+So actual difference is 1 hour 2 min 19seconds. 
+1 hour for SLA duration. 
+So actual difference is 2 min 19 seconds. 
+As per business logic we make it ceiling (3min) when it is 2 min 30 seconds or above. 
+As it is 2min 19seconds it showing as 2 minutes"
+2025-11-17,"Site S183, RTU Low battery not clearing",High,Closed,Configuration Change (L1),Willowglen,Prasad,,,,
+2025-11-18,"Another query from LTA;  for October 2025 Late response the below highlighted break down datetime stamp shows 21.22:57,
+does CFEMS round upto 21:22?
+based on this, KPI 30 minis 21:22 to 22:01 is 39 minis, exceed 9 mins, why reflecting 8 mins?",High,Closed,Configuration Change (L1),David Chu,Nagib,,,,In this scenario alarm case id is A252962122-812536. It was set at 2025-10-23 21:22:57.767 and cleared at 2025-10-23 22:01:21.857. Total difference is 38 Min 24 seconds. As final output is 8 min 24 seconds (second portion is not 30 or more) it is showing  as 8 minute.
+2025-11-21,"Please re-check why this case was not reflected in the Exceeded Repair Time for S506 on 10/09/2025. Is it because the 24-hour allowable repair time applies to TR255 (Surbana)? please re-confirm the allowable repair time
+1. TR255 - Restoration Time for CFEMS fault - Lift Sites = 2 hours
+2. TR255 - Restoration Time for Cfems fault -  Other Equipment = 6 hours
+3. TR255 - Restoration Time for CCTV Fault = 24 hours",High,Closed,Configuration Change (L1),Bernard,Nagib,,,,"Logic not functioning.  Now implemented
+ TR255 - Restoration Time for CFEMS fault - Lift Sites = 2 hours"
+2025-11-24,Provide VAPT - Provide Some clarifications - via email,High,Closed,Query (L1) ,Bernard,Prasad,,,,
+2025-11-25,"SMS was activated for Site S194 – Bukit Batok East Ave 3, near Blk 229 / Blk 231, on 22/11/2025 at 9:00 AM,
+with the below changes to the electrical contract number.
+
+LIFT Contract Nbr: TR389 (KONE)
+
+Electrical Contract Nbr: TR412E (ATS)    TR412W
+
+LTA Id: 50200",High,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-11-24,"Availability/late response and exceed repair reports
+Hi Prasad, Kindly assist to omit yellow highlighter cases.",Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-11-26,Lift bits not tallied as per the IDC list. To be discuss,High,Closed,Request (L1),Bernard,Prasad,,,,
+2025-11-27,"Need help for CFEMS guth@cc8 and guth@cc5, both of our accounts arte locked.",Low,Closed,Configuration Change (L1),Guthrie,Nasir,,,,
+2025-11-27,Request of updated Bitpoint List,Low,Closed,Request (L1),Bernard,Prasad,,,,
+2025-11-27,Please find the attached for your omission.,Low,Closed,Request (L1),David Chu,Prasad,,,,
+2025-11-27,Minor discrepancies in the time. Please adjust.,Low,Closed,Request (L1),David Chu,Prasad,,,,
+2025-02-12,"Bernard from LTA informed us that there is a discrepancy between the signal data and the CCTV footage.
+Could you please check and advise if there is anything wrong with the CCTV setup?
+CFEMS has confirmed that both the fault-set date/time and the system time are correct.
+
+S506 -10/09/2025 1.32  3:46
+14 MINUTES
+
+RTU - 2 HRS
+RTU - 6
+DVRVARA - 24",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-02-12,"New Willowglen User to access CFEMS and SMS receive role.
+User : Megat Harith",Low,Closed,Login Issue (L1),Willowglen,Prasad,,,,
+2025-02-12,The new sj@engr12 user doesn’t have the view deviice/stautus alarm screen access,Low,Closed,Request (L1),Willowglen,Prasad,,,,
+2025-02-12,Please remove the highlighted case. Thank you.,Low,Closed,Request (L1),Seetoh,Prasad,,,,
+,My account is locked. Please help to unlock. Thank you,Low,Closed,Request (L1),Kone,Prasad,,,,
+2025-02-12,Please assist to remove the highlighted cases in blue and to change the clear date timing for the highlighted case in yellow.,Low,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-02-12,"Please help to restore all the late response time to the original.
+
+For the availability, please help to remove the highlighted copy.",Low,Closed,Request (L1),Seetoh,Prasad,,,,
+2025-02-12,Please assist to omit yellow highlighted cases.,Low,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-02-12,"From LTA feedback:-
+
+While preparing the availability report, they noticed the CCTV timing is not in sync.
+
+This issue has been brought up several times already.",Medium,Closed,Request (L1),Bernard,Willowglen,,,,
+2025-03-12,"Please put in exceed repair time algorithm from Feb 2025 till today. Need to see how many cases missed out
+After confirming, then you can ‘mask’ it from CFEMS
+This urgent. Let me know once done so I can go CFEMS to see. Before lunch ya
+Because now Feb 2025 till Oct 2025 I don’t see any exceed repair cases
+Need it before lunch
+Algorithm is there right? Just need to reflect it in CFEMS for now",Medium,Closed,Others (L1),Bernard,Nagib,,,,"For the discrepancy listed below, the issue has been resolved by our technical team. The SQL query’s date filter was not working as expected, so it has been adjusted and is now functioning correctly."
+2025-03-12,"Guthrie user --> Maintenance creation , unable to select the Contract Nubmber",Medium,Closed,Access Issue (L1),Guthrie,Nagib,,,,
+2025-03-12,Can assist? there's no drop list for contract no.. i can't update my schedule maintenance,Medium,Closed,Access Issue (L1),Sing-Moh,Nagib,,,,
+2025-03-12,"For your omission, please.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-04-12,"Ridhwan, SMS acknolwedgment not seems to be working",Medium,Closed,Others (L1),Willowglen,Saiful,,,,No issues found
+2025-05-12,Please assist to unblock my account again. So sorry about this ,Low,Closed,Login Issue (L1),Kone,Prasad,,,,
+2025-05-12,Please assist to unblock my account again. So sorry about this ,Low,Closed,Request (L1),Kone,Prasad,,,,
+2025-08-12,My account guth@engr1 is locked. Please help to unlock. Thank you. Saravanan,Low,Closed,Request (L1),Guthrie,Prasad,,,,
+2025-08-12,"For case A253402012-291815-  no sms was delivered, please check and confirm",Medium,Closed,Others (L1),David Chu,Prasad,,,,Sendquck sms -log shows sms was delivered
+2025-09-12,Send me updated escalation list for all contracts and the locations tagged to which contract and zoning,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-10-12,"Please unlock account again.  Cyril, Kone",Low,Closed,Login Issue (L1),Kone,Prasad,,,,
+2025-10-12,Send me updated SMS escalation list for all contracts ,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-10-12,Please assist to omit below case for late response.,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2025-11-12,Kindly assist to change the timing as highlighted in yellow.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2025-11-12,"Site S047 -Pump 5 running was cleared at site, but CFEMS still set.  Please check",Medium,Closed,Request (L1),Guthrie,Prasad,,,,Bitpoint refreshed.
+2025-11-12,Noticed S047 Diagnostic points are not triggering.,High,Closed,Others (L1),Prasad,Nagib,,,,
+2025-12-17,Password update email shows wrong update Time.  please check,Low,Closed,Login Issue (L1),Prasad,Nagib,2025-12-22,,,
+2025-12-17,"Mr.Yeh tries to change his login password, but failes.",Low,Closed,Login Issue (L1),Prasad,Prasad,,,,Findings:-  the current password is wronly entered.
+2025-12-17,S071-Admirality - PUMP 2 keeps toggling.,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,It's real faults. Due to heavy raining
+2025-12-17,SMS Log files for Site S071 - PUMP trip cases for date 16th Dec & 17 Dec 2025,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2025-12-18,"For your amendment, please.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-12-19,Contract TR390 - Omission of cases.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-12-26,"The end timing is still inaccurate. Should be 30/11/2025, 16:33hrs.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-12-26,"For your omission, please.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2025-12-26,"David and I will be overseas during this period.
+
+Please amend the following contract escalation list.
+TR390: Include Winston Chua to LTA1 & Anna Lim to LTA2
+TR287: Include Winston Chua to LTA1
+TR412N: Include Clara Ng to LTA1 & Winston Seetoh to LTA2
+TR255: Include Anna Lim to LTA1
+ ",Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2026-02-01,Please remove the highlighted case. Thank you.,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2026-02-01,"I have just re-join back Otis and would need a new log in for Cfems Log in
+Do help me to create a log in please
+Email : David.zhong1@otis.com
+Mobile Number : 94233067",Medium,Closed,Access Issue (L1),OTIS,Prasad,,,,
+2026-02-01,"My acc has been locked , able to assist with a reset?",Medium,Closed,Login Issue (L1),OTIS,Prasad,,,,
+2026-01-06,"There is an unclear alarm in CFEMS portal but it is not being reflected in the CFEMS app.
+Please assist to check. Thank you.",High,Closed,Enhancement (L2),Seetoh,Nagib,,,,Mobile app fixed to include the devices UPS & Fire systems.
+2026-01-07,"one of the Kone user unable to change the password, could you able to trace the user kone@cc what's the issue?",Medium,Closed,Login Issue (L1),Kone,Prasad,,,,current password entered is wrong
+2026-01-07,Kone user account -kone@engr4 - has been locked out,Low,Closed,Login Issue (L1),Kone,Prasad,,,,
+2026-01-07,Please assist to remove the highlighted cases in blue and to change the clear date timing for the highlighted case in yellow.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2026-01-08,Kindly assist to omit the case as highlighted in blue.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2026-01-08,Please assist to omit yellow highlighted cases.,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2026-01-09,Escalation List- Kindly revert to original list and send me the updated list as of today.,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2026-01-09,For your omission please.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2026-01-12,Please remove the highlighted case. Thank you.,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2026-01-15,"Hi Prasad,
+Need your assistance to create CFEMS account for following contacts. They will be using the CFEMS mobile application.
+ --------------------------------- 
+TR412N
+Tan Xiao Xuan
+Loh Teck Yang
+Richard Sng
+Chua Lin Tiam
+ ---------------------------------
+TR412W
+Tevin Teo
+Loh Teck Yang
+Richard Sng
+Chua Lin Tiam
+ --------------------------------- 
+TR412C
+Ching Yee
+Loh Teck Yang
+Richard Sng
+Chua Lin Tiam
+  ---------------------------------
+ TR412E
+Philemon Choo
+Loh Teck Yang
+Richard Sng
+Chua Lin Tiam
+  ---------------------------------",Medium,Closed,Request (L1),Prasad,Prasad,,,,
+2026-01-15,"User account locked, and not rember the the user id.  By Kannan XJ",Low,Closed,Login Issue (L1),XJ,Prasad,,,,
+2026-01-15,XJ@CC account locked.  Please reset passwrod,Low,Closed,Login Issue (L1),XJ,Prasad,,,,
+2026-01-15,"S153-Balestier Road Near Mcnair road , lift 2 operation is suspended temporarly.  Disable SMS tonight.",High,Closed,Request (L1),Bernard,Prasad,,,,
+2026-01-16,"One case for your amendment, please.",Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2026-01-19,"Hi Prasad, got clock more than 45mins within the month, can check why is it reflected overdue?
+thought that time your logic is as long as its within the month got key switch for that 45mins then following month generate will not reflect overdue",High,Closed,Application Bugs (L2),Bernard,Nagib,,,,Bug fixed by Nagib
+2026-01-19,"When the LTA user “lta@wc” receives the prompt “Your password is going to expire soon” and attempts to change the password, the application redirects directly to the login page. The password change screen does not appear (unlike in my case, as shown below).",High,Closed,Login Issue (L1),Winston Chu,Prasad,,,,Role assigned to LTA 
+2026-01-20,For your omission please.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2026-01-22,Plesae acknolwedge the cases of site S519-Punggol way - not acknolwedged by HDB Contractors,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2026-01-23,"TR287, Forgot to schedule the preventive maintneance schedule for January 2026.  Please advice.
+-Saravanan, XJ",Medium,Closed,Request (L1),XJ,Prasad,,,,
+2026-01-23,Mr.Yeh- informed that he is not receiving the OTP.  Please check if there are any issues from our end.,Medium,Closed,Request (L1),Willowglen,Prasad,,,,
+2026-01-23,"Mr Saravanan, XJ,  On-test site appears in the Scheduled Maintnenace Create page.",High,Closed,Application Bugs (L2),XJ,Nagib,,,,
+2026-01-28,"TR287, Forgot to schedule the preventive maintneance schedule for January 2026.  Please advice.
+-Saravanan, XJ",Medium,Closed,Request (L1),XJ,Prasad,,,,
+2026-01-28,Prepare simple CFEMS Archiecture for LTA,Medium,Closed,Request (L1),Bernard,Prasad,,,,
+2026-01-29,"Rueben,Singmoh, unable to get the otp",Medium,Closed,Request (L1),Sing-Moh,Prasad,,,,
+2026-01-30,"Kindly help look into one of my Tech CFEMS Account , he is not able to log into the cfems account.
+Able to assist to unlock for him , I have cc his email in the email as well
+Email : shrinivashan.sankaran@otiselevator.biz",Medium,Closed,Request (L1),OTIS,Prasad,,,,
+2026-01-30,Please assist to remove the highlighted cases in blue.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2026-02-02,TR360- For your omission please.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2026-02-02,Please omit the following 2 entries.,Medium,Closed,Request (L1),David Chu,Prasad,,,,
+2026-02-02,Please assist to remove the highlighted cases in blue.,Medium,Closed,Request (L1),Clara Ng,Prasad,,,,
+2026-02-02,ATS User - Account locked out - Dermawan,Medium,Closed,Request (L1),ATS,Prasad,,,,
+2026-02-03,Mr. Yeh - unable to get the OTP,Medium,Closed,Request (L1),Willowglen,Prasad,,,,
+2026-02-03,"Ridhwan, OTP is not receiving",Medium,Closed,Request (L1),Willowglen,Prasad,,,,
+2026-02-03,"Randy, Kone,  Unable to reset her password",Medium,Closed,Request (L1),Kone,Prasad,,,,
+2026-02-03,Please assist to omit yellow highlighted cases for the 3 reports attached,Medium,Closed,Request (L1),Winston Chu,Prasad,,,,
+2026-02-03,Please remove the highlighted case. Thank you.,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2026-02-03,Please assist to remove 1 more row of highlighted case.,Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2026-02-04,"Apologies, 1 final row to remove",Medium,Closed,Request (L1),Seetoh,Prasad,,,,
+2026-02-05,"Thennish from ATS , User account Locked out.",Low,Closed,Request (L1),ATS,Prasad,2026-02-05,,,
+2026-02-05,"The Issue: Users with corporate domain names are not receiving any emails after the login/password trigger.
+ Users have to attempt logging in multiple times, and only occasionally are they able to receive it.",High,Open,Application Bugs (L2),Prasad,Saiful,,,,
+2026-02-09," Please also help to create a CFEMS account, Faizudin Mohamed faizudin@xjelevator.com.sg,",Medium,Closed,Request (L1),XJ,Prasad,,,,
+2026-02-09,Kindly input your logic to filter out the cases as per below. TR255 exceed repair time reports from Feb 2025 to October 2025,High,Closed,Request (L1),Bernard,Nagib,2026-02-10,NA,,Delivered
