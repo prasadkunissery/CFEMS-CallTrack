@@ -25,9 +25,6 @@ class CallRecordUpdate(CallRecordBase):
 class CallRecord(CallRecordBase):
     id: int
 
-    class Config:
-        orm_mode = True
-
 class DropdownOptionBase(BaseModel):
     category: str
     value: str
@@ -42,6 +39,3 @@ class DropdownOptionUpdate(DropdownOptionBase):
 
 class DropdownOption(DropdownOptionBase):
     id: int
-
-    class Config:
-        orm_mode = True

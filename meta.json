@@ -1,0 +1,101 @@
+{
+  "auth": {
+    "oAuthProviders": [
+      "github",
+      "google"
+    ],
+    "requireEmailVerification": true,
+    "passwordMinLength": 6,
+    "requireNumber": false,
+    "requireLowercase": false,
+    "requireUppercase": false,
+    "requireSpecialChar": false,
+    "verifyEmailMethod": "code",
+    "resetPasswordMethod": "code"
+  },
+  "database": {
+    "tables": [
+      {
+        "tableName": "call_records",
+        "recordCount": 387
+      },
+      {
+        "tableName": "dropdown_options",
+        "recordCount": 36
+      }
+    ],
+    "totalSizeInGB": 0.009083553217351437,
+    "hint": "To retrieve detailed schema information for a specific table, call the get-table-schema tool with the table name."
+  },
+  "storage": {
+    "buckets": [],
+    "totalSizeInGB": 0
+  },
+  "functions": [],
+  "aiIntegration": {
+    "models": [
+      {
+        "inputModality": [
+          "text",
+          "image"
+        ],
+        "outputModality": [
+          "text"
+        ],
+        "modelId": "deepseek/deepseek-v3.2"
+      },
+      {
+        "inputModality": [
+          "text",
+          "image"
+        ],
+        "outputModality": [
+          "text"
+        ],
+        "modelId": "minimax/minimax-m2.1"
+      },
+      {
+        "inputModality": [
+          "text",
+          "image"
+        ],
+        "outputModality": [
+          "text"
+        ],
+        "modelId": "x-ai/grok-4.1-fast"
+      },
+      {
+        "inputModality": [
+          "text",
+          "image"
+        ],
+        "outputModality": [
+          "text"
+        ],
+        "modelId": "anthropic/claude-sonnet-4.5"
+      },
+      {
+        "inputModality": [
+          "text",
+          "image"
+        ],
+        "outputModality": [
+          "text"
+        ],
+        "modelId": "openai/gpt-4o-mini"
+      },
+      {
+        "inputModality": [
+          "text",
+          "image"
+        ],
+        "outputModality": [
+          "text",
+          "image"
+        ],
+        "modelId": "google/gemini-3-pro-image-preview"
+      }
+    ]
+  },
+  "version": "1.0.0"
+}
